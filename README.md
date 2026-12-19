@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/55/e8/af/55e8af23ff4e1055efd3605624dceb66.gif" width="100%" height="400px" />
-
-<br/>
-
 ### *“Every great build starts as a rough sketch.”*
 
 ## I'm Yugraj Joshi
@@ -22,27 +18,3 @@
 *I place a strong emphasis on understanding how systems function beneath the surface and approach learning through disciplined practice, logical reasoning, and continuous incremental improvement.*
 
 ---
-<div align="center" >
-  
-## Technical Proficiencies
-
-<img src="https://skillicons.dev/icons?i=cpp,python,typescript,js,react,nodejs,django,tailwind,html,css,mysql,sqlite,postgresql,mongodb" />
-
----
-
-## Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
-
----
-</div>
-<h2 >🌐 Connect With Me</h2>
-
-<p>
-  <a href="https://www.linkedin.com/in/yugrajjoshi/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
-  </a>
-  <a href="https://leetcode.com/u/yugrajjoshi/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
-  </a>
-</p>
